@@ -2,17 +2,17 @@ import '../models/match_models.dart';
 
 class LocalDataService {
   static const List<TeamInfo> popularTeams = [
-    TeamInfo(id: 'raja', name: 'Raja CA', nameAr: 'الرجاء الرياضي', short: 'RCA', primaryColor: '#008751', secondaryColor: '#FFFFFF'),
-    TeamInfo(id: 'wydad', name: 'Wydad AC', nameAr: 'الوداد الرياضي', short: 'WAC', primaryColor: '#D62828', secondaryColor: '#FFFFFF'),
-    TeamInfo(id: 'far', name: 'AS FAR', nameAr: 'الجيش الملكي', short: 'FAR', primaryColor: '#1E293B', secondaryColor: '#008751'),
-    TeamInfo(id: 'mar', name: 'Morocco', nameAr: 'المغرب', short: 'MAR', primaryColor: '#C1272D', secondaryColor: '#006233'),
-    TeamInfo(id: 'rma', name: 'Real Madrid', nameAr: 'ريال مدريد', short: 'RMA', primaryColor: '#1E293B', secondaryColor: '#F5C542'),
-    TeamInfo(id: 'fcb', name: 'FC Barcelona', nameAr: 'برشلونة', short: 'FCB', primaryColor: '#A50044', secondaryColor: '#004D98'),
-    TeamInfo(id: 'liv', name: 'Liverpool', nameAr: 'ليفربول', short: 'LIV', primaryColor: '#C8102E', secondaryColor: '#00B2A9'),
-    TeamInfo(id: 'mci', name: 'Man City', nameAr: 'مانشستر سيتي', short: 'MCI', primaryColor: '#38BDF8', secondaryColor: '#0F172A'),
-    TeamInfo(id: 'psg', name: 'Paris SG', nameAr: 'باريس سان جيرمان', short: 'PSG', primaryColor: '#004170', secondaryColor: '#DA291C'),
-    TeamInfo(id: 'hil', name: 'Al-Hilal', nameAr: 'الهلال', short: 'HIL', primaryColor: '#0057B8', secondaryColor: '#FFFFFF'),
-    TeamInfo(id: 'nas', name: 'Al-Nassr', nameAr: 'النصر', short: 'NAS', primaryColor: '#F7D117', secondaryColor: '#0038A8'),
+    TeamInfo(id: 'raja', name: 'Raja CA', nameAr: 'الرجاء الرياضي', short: 'RCA', primaryColor: '#008751', secondaryColor: '#FFFFFF', logoUrl: 'https://media.api-sports.io/football/teams/976.png'),
+    TeamInfo(id: 'wydad', name: 'Wydad AC', nameAr: 'الوداد الرياضي', short: 'WAC', primaryColor: '#D62828', secondaryColor: '#FFFFFF', logoUrl: 'https://media.api-sports.io/football/teams/968.png'),
+    TeamInfo(id: 'far', name: 'AS FAR', nameAr: 'الجيش الملكي', short: 'FAR', primaryColor: '#1E293B', secondaryColor: '#008751', logoUrl: 'https://media.api-sports.io/football/teams/969.png'),
+    TeamInfo(id: 'mar', name: 'Morocco', nameAr: 'المغرب', short: 'MAR', primaryColor: '#C1272D', secondaryColor: '#006233', logoUrl: 'https://media.api-sports.io/football/teams/31.png'),
+    TeamInfo(id: 'rma', name: 'Real Madrid', nameAr: 'ريال مدريد', short: 'RMA', primaryColor: '#1E293B', secondaryColor: '#F5C542', logoUrl: 'https://media.api-sports.io/football/teams/541.png'),
+    TeamInfo(id: 'fcb', name: 'FC Barcelona', nameAr: 'برشلونة', short: 'FCB', primaryColor: '#A50044', secondaryColor: '#004D98', logoUrl: 'https://media.api-sports.io/football/teams/529.png'),
+    TeamInfo(id: 'liv', name: 'Liverpool', nameAr: 'ليفربول', short: 'LIV', primaryColor: '#C8102E', secondaryColor: '#00B2A9', logoUrl: 'https://media.api-sports.io/football/teams/40.png'),
+    TeamInfo(id: 'mci', name: 'Man City', nameAr: 'مانشستر سيتي', short: 'MCI', primaryColor: '#38BDF8', secondaryColor: '#0F172A', logoUrl: 'https://media.api-sports.io/football/teams/50.png'),
+    TeamInfo(id: 'psg', name: 'Paris SG', nameAr: 'باريس سان جيرمان', short: 'PSG', primaryColor: '#004170', secondaryColor: '#DA291C', logoUrl: 'https://media.api-sports.io/football/teams/85.png'),
+    TeamInfo(id: 'hil', name: 'Al-Hilal', nameAr: 'الهلال', short: 'HIL', primaryColor: '#0057B8', secondaryColor: '#FFFFFF', logoUrl: 'https://media.api-sports.io/football/teams/2932.png'),
+    TeamInfo(id: 'nas', name: 'Al-Nassr', nameAr: 'النصر', short: 'NAS', primaryColor: '#F7D117', secondaryColor: '#0038A8', logoUrl: 'https://media.api-sports.io/football/teams/2939.png'),
   ];
 
   static String _utcIso(DateTime day, int hourUtc, int minuteUtc) {
@@ -105,7 +105,7 @@ class LocalDataService {
         referee: 'M. Oliver',
         round: 'Matchweek 23',
         home: popularTeams[6], // Liverpool
-        away: const TeamInfo(id: 'ars', name: 'Arsenal', nameAr: 'أرسنال', short: 'ARS', primaryColor: '#EF0107', secondaryColor: '#FFFFFF'),
+        away: const TeamInfo(id: 'ars', name: 'Arsenal', nameAr: 'أرسنال', short: 'ARS', primaryColor: '#EF0107', secondaryColor: '#FFFFFF', logoUrl: 'https://media.api-sports.io/football/teams/42.png'),
         homeScore: isToday || isPast ? 1 : null,
         awayScore: isToday || isPast ? 1 : null,
         htHome: isPast ? 1 : null,
@@ -199,7 +199,7 @@ class LocalDataService {
         referee: 'J. Gil Manzano',
         round: 'Matchday 22',
         home: popularTeams[5], // Barcelona
-        away: const TeamInfo(id: 'atm', name: 'Atlético Madrid', nameAr: 'أتلتيكو مدريد', short: 'ATM', primaryColor: '#CB3524', secondaryColor: '#FFFFFF'),
+        away: const TeamInfo(id: 'atm', name: 'Atlético Madrid', nameAr: 'أتلتيكو مدريد', short: 'ATM', primaryColor: '#CB3524', secondaryColor: '#FFFFFF', logoUrl: 'https://media.api-sports.io/football/teams/530.png'),
         homeScore: isToday || isPast ? 3 : null,
         awayScore: isToday || isPast ? 1 : null,
         htHome: isToday || isPast ? 2 : null,
@@ -248,7 +248,7 @@ class LocalDataService {
         referee: 'C. Turpin',
         round: 'Matchday 20',
         home: popularTeams[8], // PSG
-        away: const TeamInfo(id: 'om', name: 'Marseille', nameAr: 'أولمبيك مارسيليا', short: 'OM', primaryColor: '#2FAEE0', secondaryColor: '#FFFFFF'),
+        away: const TeamInfo(id: 'om', name: 'Marseille', nameAr: 'أولمبيك مارسيليا', short: 'OM', primaryColor: '#2FAEE0', secondaryColor: '#FFFFFF', logoUrl: 'https://media.api-sports.io/football/teams/81.png'),
         homeScore: isPast ? 2 : null,
         awayScore: isPast ? 0 : null,
         channels: const [
@@ -313,7 +313,7 @@ class LocalDataService {
         referee: 'M. Ghorbal',
         round: 'Group Stage',
         home: popularTeams[2], // AS FAR
-        away: const TeamInfo(id: 'ahl', name: 'Al Ahly', nameAr: 'الأهلي المصري', short: 'AHL', primaryColor: '#CC0000', secondaryColor: '#FFFFFF'),
+        away: const TeamInfo(id: 'ahl', name: 'Al Ahly', nameAr: 'الأهلي المصري', short: 'AHL', primaryColor: '#CC0000', secondaryColor: '#FFFFFF', logoUrl: 'https://media.api-sports.io/football/teams/1029.png'),
         homeScore: isPast ? 1 : null,
         awayScore: isPast ? 0 : null,
         channels: const [

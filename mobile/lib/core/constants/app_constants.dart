@@ -1,6 +1,6 @@
 class AppConstants {
   static const String appName = 'Yalla Koran';
-  static const String appVersion = '1.0.0';
+  static const String appVersion = '1.0.1';
 
   // Override via --dart-define=API_BASE_URL=https://api.yallakoran.app
   // Or update dynamically from the Settings screen in-app.

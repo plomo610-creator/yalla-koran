@@ -22,6 +22,7 @@ function normalizeFixture(fx) {
       nameAr: leagueName,
       country: fx.league?.country || '',
       badgeCode: (fx.league?.country || 'LG').slice(0, 2).toUpperCase(),
+      logoUrl: fx.league?.logo || null,
     },
     status: mapStatus(fx.fixture?.status?.short),
     minute: fx.fixture?.status?.elapsed || null,
@@ -38,6 +39,7 @@ function normalizeFixture(fx) {
       short: shortCode,
       primaryColor: '#008751',
       secondaryColor: '#FFFFFF',
+      logoUrl: fx.teams?.home?.logo || null,
     },
     away: {
       id: String(fx.teams?.away?.id || awayCode),
@@ -46,6 +48,7 @@ function normalizeFixture(fx) {
       short: awayCode,
       primaryColor: '#1E293B',
       secondaryColor: '#E2E8F0',
+      logoUrl: fx.teams?.away?.logo || null,
     },
     score: {
       home: fx.goals?.home ?? null,

@@ -24,9 +24,9 @@ class LegalScreen extends StatelessWidget {
         icon: Icons.tv_off_rounded,
         title: s.tr('احترام حقوق البث والشعارات', 'Droits de diffusion & logos', 'Broadcast & Trademark Compliance'),
         body: s.tr(
-          'لا يبث التطبيق أي روابط مقرصنة أو غير رسمية، ويعرض فقط أسماء القنوات الرسمية الناقلة للمباريات. يتم استخدام شارات هندسية مخصصة لتجنب التعدي على العلامات التجارية المسجلة.',
-          'Aucune diffusion piratée n’est proposée. Seules les chaînes officielles sont affichées, avec des écussons graphiques neutres respectant les marques déposées.',
-          'No pirated or unauthorized streams are hosted or linked. Only official broadcast channel listings and custom geometric team monograms are displayed.',
+          'لا يبث التطبيق أي روابط مقرصنة أو غير رسمية، ويعرض فقط أسماء القنوات الرسمية الناقلة للمباريات. يتم تحميل شعارات الفرق ديناميكياً عبر مزوّد بيانات كرة القدم لأغراض التعريف فقط (مع شارات بديلة عند غياب الاتصال)، وبدون تخزين أي أصول محمية داخل التطبيق.',
+          'Aucune diffusion piratée n’est proposée. Seules les chaînes officielles sont affichées. Les logos d’équipes sont chargés dynamiquement depuis l’API sportive à des fins d’identification uniquement, avec écussons de secours hors-ligne.',
+          'No pirated or unauthorized streams are hosted or linked. Only official broadcast channel listings are shown. Team crests are loaded dynamically from the sports data API for identification purposes only, with monogram fallbacks offline.',
         ),
       ),
       (

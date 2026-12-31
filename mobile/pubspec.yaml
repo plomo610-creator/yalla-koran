@@ -1,7 +1,7 @@
 name: yalla_koran
 description: "Yalla Koran - Daily Football Matches, Local Times, Channels & Live Alerts"
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.14.0

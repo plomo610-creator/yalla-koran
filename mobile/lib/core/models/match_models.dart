@@ -4,6 +4,7 @@ class LeagueInfo {
   final String nameAr;
   final String country;
   final String badgeCode;
+  final String? logoUrl;
 
   const LeagueInfo({
     required this.id,
@@ -11,6 +12,7 @@ class LeagueInfo {
     required this.nameAr,
     required this.country,
     required this.badgeCode,
+    this.logoUrl,
   });
 
   String localizedName(String langCode) => langCode == 'ar' ? nameAr : name;
@@ -21,6 +23,7 @@ class LeagueInfo {
         nameAr: json['nameAr']?.toString() ?? json['name']?.toString() ?? 'دوري',
         country: json['country']?.toString() ?? '',
         badgeCode: json['badgeCode']?.toString() ?? 'LG',
+        logoUrl: json['logoUrl']?.toString(),
       );
 }
 
@@ -31,6 +34,7 @@ class TeamInfo {
   final String short;
   final String primaryColor;
   final String secondaryColor;
+  final String? logoUrl;
 
   const TeamInfo({
     required this.id,
@@ -39,6 +43,7 @@ class TeamInfo {
     required this.short,
     required this.primaryColor,
     required this.secondaryColor,
+    this.logoUrl,
   });
 
   String localizedName(String langCode) => langCode == 'ar' ? nameAr : name;
@@ -50,6 +55,7 @@ class TeamInfo {
         short: json['short']?.toString() ?? 'TM',
         primaryColor: json['primaryColor']?.toString() ?? '#008751',
         secondaryColor: json['secondaryColor']?.toString() ?? '#FFFFFF',
+        logoUrl: json['logoUrl']?.toString(),
       );
 }
 

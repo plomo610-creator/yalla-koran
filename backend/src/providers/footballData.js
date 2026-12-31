@@ -19,6 +19,7 @@ function normalizeMatch(m) {
       nameAr: leagueName,
       country: m.area?.name || '',
       badgeCode: (m.competition?.code || 'LG').slice(0, 2).toUpperCase(),
+      logoUrl: m.competition?.emblem || null,
     },
     status: mapStatus(m.status),
     minute: m.minute || null,
@@ -33,6 +34,7 @@ function normalizeMatch(m) {
       short: m.homeTeam?.tla || (m.homeTeam?.name || 'HOM').slice(0, 3).toUpperCase(),
       primaryColor: '#008751',
       secondaryColor: '#FFFFFF',
+      logoUrl: m.homeTeam?.crest || null,
     },
     away: {
       id: String(m.awayTeam?.id || 'away'),
@@ -41,6 +43,7 @@ function normalizeMatch(m) {
       short: m.awayTeam?.tla || (m.awayTeam?.name || 'AWY').slice(0, 3).toUpperCase(),
       primaryColor: '#1E293B',
       secondaryColor: '#E2E8F0',
+      logoUrl: m.awayTeam?.crest || null,
     },
     score: {
       home: m.score?.fullTime?.home ?? null,
