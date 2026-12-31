@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+*.env
+!*.env.example
+firebase-service-account*.json
+google-services.json
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Flutter / Dart / Android build outputs
+mobile/.dart_tool/
+mobile/.packages
+mobile/.flutter-plugins*
+mobile/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/app/debug/
+mobile/android/app/release/
+mobile/android/key.properties
+*.jks
+*.keystore
+
+# Binary release APK (uploaded via GitHub Releases, not tracked in git)
+*.apk
+*.aab
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
